@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Todo Chat (MCP demo)</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="chat">
+    <h1>Todo Chat</h1>
+    <p class="hint">Ask about your todos, add/update/delete them, or search the web — the LLM picks the right MCP tool.</p>
+    <div id="messages" class="messages"></div>
+    <form id="chat-form" class="input-row">
+      <input id="chat-input" type="text" placeholder="e.g. Add a todo to buy eggs" autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
